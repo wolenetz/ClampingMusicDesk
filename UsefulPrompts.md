@@ -90,3 +90,24 @@ Common issues:
 - Wrong alignment mode (Align.MIN vs Align.CENTER) → positions cut incorrectly
 - Z-height spans wrong range → affects spine/riser area when shouldn't"
 ```
+
+## Prompt for preparing update to README.md based on changes since a point in git history (e.g. since v1.0.0 tag)
+```
+Do a scan of the changes in this git repo since the v1.0.0 tag. On the current
+branch (first, make a new one and check it out if on main), update the README.md with appropriate, concise detail. Since
+this will take a lot of reading: 1) read the current README.md. 2) Scan the git
+history in chunks of 5 commits at a time (list them first, number them, and
+persist that listing in src/py/tmp/changes.md) and then spawn serial subagents
+to deep-dive into 5 commits at a time (starting from the v1.0.0 tag) and
+summarize key points into src/py/tmp/keypoints.md. 3) double-check all of the
+numbered commits have been deep-dived, and spawn serial subagents to deep-dive
+those until all numbered commits have been deep-dived. 4) update README.md with
+details from src/py/tmp/keypoints.md that are relative to the content of the
+README.md.
+Do *not* repeat the same or very
+similar summary points within the resulting README.md; be extremely concise.
+5) Do one last review of the README.md to ensure it has no such repetition.
+*critical* For each step that makes an update to src/py/tmp/changes.md,
+src/py/tmp/keypoints.md or README.md, make a commit locally on the current
+branch. Do *not* attempt to push or merge.
+```
