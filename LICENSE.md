@@ -1,24 +1,21 @@
-# Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)
+# Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA-4.0)
+
+SPDX-License-Identifier: CC-BY-SA-4.0
 
 Copyright (c) 2026 Matthew Wolenetz
 
-This work is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
-
-To view a copy of this license, visit:
-https://creativecommons.org
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0 International License. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/4.0/ or send a letter to Creative Commons, PO Box 1866, Mountain View, CA 94042, USA.
 
 ## Summary of Terms
 
 You are free to:
-* **Share** — copy and redistribute the material in any medium or format.
-* **Adapt** — remix, transform, and build upon the material.
+* **Share** — copy and redistribute the material in any medium or format for any purpose, even commercially.
+* **Adapt** — remix, transform, and build upon the material for any purpose, even commercially.
 
 Under the following terms:
-* **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made.
-* **NonCommercial** — You may not use the material for commercial purposes (including selling digital files or physical 3D prints of this design).
+* **Attribution** — You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
 * **ShareAlike** — If you remix, transform, or build upon the material, you must distribute your contributions under the same license as the original.
 
-## Commercial Inquiries & Reservation of Rights
+## Reservation of Rights
 
-All rights not expressly granted under CC BY-NC-SA 4.0 are reserved by the copyright holder. Commercial licensing or future proprietary revisions remain solely under the control of the original author.
-
+All rights not expressly granted under CC BY-SA-4.0 are reserved by the copyright holder.
