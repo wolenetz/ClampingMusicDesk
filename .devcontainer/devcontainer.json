@@ -4,6 +4,9 @@
   "service": "freecad-gui",
   "workspaceFolder": "/workspace/ClampingMusicDesk",
   "shutdownAction": "none",
+  "remoteEnv": {
+    "OCP_PORT": "3940"
+  },
   "customizations": {
     "vscode": {
       "extensions": [
