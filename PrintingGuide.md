@@ -1,4 +1,4 @@
-## Clamping Music Desk for OnStage Keyboard Stand
+## Clamping Music Desk for On-Stage Keyboard Stand
 
 ### Summary
 

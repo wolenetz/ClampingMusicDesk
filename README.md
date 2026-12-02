@@ -1,8 +1,8 @@
-# **Clamping Music Desk for OnStage Keyboard Stand**
+# **Clamping Music Desk for On-Stage Keyboard Stand**
 
 ## Project Overview
 
-A 3D-printed clamping music desk that can be assembled in multiple configurations (single-riser, dual-riser, full/low-profile, extra-tall) to hold sheet music or books. It attaches to an "OnStage" brand keyboard stand.
+A 3D-printed clamping music desk that can be assembled in multiple configurations (single-riser, dual-riser, full/low-profile, extra-tall) to hold sheet music or books. It attaches to an "On-Stage" WS8550, WS8540 or similar 30mm square tube crossbar keyboard stand.
 The current version (v2+) uses build123d Python-based CAD modeling for local development with FreeCAD and ocp_vscode visualization.
 
 ### Renders Published At:
