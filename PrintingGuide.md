@@ -1,4 +1,10 @@
 ## Clamping Music Desk for OnStage Keyboard Stand
+
+### Summary
+
+Heavy-duty clamping music desk, book holder, and tablet stand designed for **30mm square tubing**, specifically tailored for the **On-Stage WS8550** (and compatible with **WS8540** T-stands or similar 30mm square-tube keyboard stands). Features a quick-release cam-lever height adjustment, adjustable page clamps, and improved upper desk guides over v1.
+
+
 **OrcaSlicer & Prusa CORE One Print Guide**
 
 ### Improvements over v1
